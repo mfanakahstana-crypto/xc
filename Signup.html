@@ -1,0 +1,269 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Sign In | EA Mobile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/materialdesignicons.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="shortcut icon" href="images/sitelogo.png">
+    <link rel="icon" href="images/sitelogo.png">
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .login-card {
+            background-color: #000000;
+            border: 1px solid #1eff00;
+            box-shadow: 0 0 15px #1eff00;
+        }
+
+        .login-card-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: drop-shadow(0 0 10px #1eff00);
+        }
+
+        .card-body {
+            padding: 2rem;
+        }
+
+        .brand-wrapper h1 {
+            color: #1eff00;
+            text-shadow: 0 0 5px #1eff00;
+            font-weight: 700;
+        }
+
+        .brand-wrapper pre p {
+            color: #1eff00;
+            text-shadow: 0 0 3px #1eff00;
+            font-style: italic;
+        }
+
+        .login-card-description {
+            color: #1eff00;
+            text-shadow: 0 0 3px #1eff00;
+            font-weight: 400;
+            font-size: 1.5rem;
+        }
+
+        .form-control {
+            background-color: #000000;
+            border: 1px solid #1eff00;
+            color: #ffffff;
+            text-shadow: 0 0 2px #1eff00;
+            border-radius: 10px;
+        }
+
+        .form-control::placeholder {
+            color: #ffffff;
+            opacity: 0.7;
+        }
+
+        .form-control:focus {
+            background-color: #000000;
+            border-color: #1eff00;
+            color: #ffffff;
+            box-shadow: 0 0 10px #1eff00;
+        }
+
+        #login {
+            background-color: #1eff00;
+            color: #000000;
+            border: none;
+            text-shadow: 0 0 5px #000000;
+            transition: all 0.3s ease;
+            font-weight: 700;
+            border-radius: 10px;
+        }
+
+        #login:hover {
+            box-shadow: 0 0 15px #1eff00;
+            transform: scale(1.05);
+        }
+
+        #login:active {
+            transform: scale(0.95);
+        }
+
+        .forgot-password-link {
+            color: #1eff00;
+            text-shadow: 0 0 3px #1eff00;
+            transition: all 0.3s ease;
+        }
+
+        .forgot-password-link:hover {
+            text-shadow: 0 0 10px #1eff00;
+        }
+
+        .login-card-footer-text {
+            color: #1eff00;
+            text-shadow: 0 0 3px #1eff00;
+        }
+
+        .login-card-footer-text a {
+            color: #1eff00;
+            text-shadow: 0 0 3px #1eff00;
+            transition: all 0.3s ease;
+        }
+
+        .login-card-footer-text a:hover {
+            text-shadow: 0 0 10px #1eff00;
+        }
+
+        .login-card-footer-nav a {
+            color: #1eff00;
+            text-shadow: 0 0 3px #1eff00;
+            transition: all 0.3s ease;
+        }
+
+        .login-card-footer-nav a:hover {
+            text-shadow: 0 0 10px #1eff00;
+        }
+
+        .custom-file-upload {
+            position: relative;
+        }
+
+        .custom-file-upload input[type="file"] {
+            display: none;
+        }
+
+        .custom-file-upload-label {
+            display: inline-block;
+            padding: 8px 15px;
+            background: #000000;
+            border: 1px solid #1eff00;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            text-align: center;
+            color: #ffffff;
+            text-shadow: 0 0 2px #1eff00;
+        }
+
+        .custom-file-upload-label:hover {
+            box-shadow: 0 0 10px #1eff00;
+        }
+
+        .file-name {
+            margin-top: 8px;
+            font-size: 0.9em;
+            color: #ffffff;
+            opacity: 0.7;
+            text-shadow: 0 0 2px #1eff00;
+            word-break: break-all;
+        }
+    </style>
+</head>
+<body>
+
+        <div class="container">
+            <div class="card login-card">
+                <div class="row no-gutters">
+                    <div class="col-md-5">
+                        <img src="https://s1.1zoom.me/big0/911/326824-aliya06.jpg" alt="login" class="login-card-img"/>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <div class="brand-wrapper">
+                                <h1>Trade Vault Admin</h1>
+                                <p class="subtitle">             _New Mentor_</p>
+                                <h2>Sign Up Page !</h2>
+                            </div>
+
+                            <form action="" method="POST" enctype="multipart/form-data" id="registrationForm">
+                                <div class="form-group">
+                                    <input type="text" id="fullName" name="fullname" class="form-control" placeholder="Full name" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <input type="text" id="displayName" name="displayname" class="form-control" placeholder="Display name, eg. Today Forex Trader" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <input type="email" id="signupEmail" name="email" class="form-control" placeholder="Email" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <input type="tel" id="whatsapp" name="phone" class="form-control" placeholder="WhatsApp Number" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <input type="text" id="instagram" name="instagram" class="form-control" placeholder="Instagram Link (e.g., https://instagram.com/username)">
+                                </div>
+
+                                <div class="form-group">
+                                    <input type="text" id="tiktok" name="tiktok" class="form-control" placeholder="TikTok Link (e.g., https://tiktok.com/@username)">
+                                </div>
+
+                                <div class="form-group">
+                                    <input type="text" id="telegram" name="telegram" class="form-control" placeholder="Telegram Channel/Group Link (e.g., https://t.me/channel)">
+                                </div>
+
+                                <div class="form-group password-toggle">
+                                    <input type="password" id="signupPassword" name="password" class="form-control" placeholder="Password" required minlength="8">
+                                    <span class="toggle-password" onclick="togglePassword('signupPassword')"></span>
+                                </div>
+
+                                <div class="form-group password-toggle">
+                                    <input type="password" id="confirmPassword" class="form-control" placeholder="Confirm Password" required>
+                                    <span class="toggle-password" onclick="togglePassword('confirmPassword')"></span>
+                                </div>
+
+                                <button type="submit" class="btn btn-block login-btn mb-4">Register</button>
+                            </form>
+
+                            <div class="toggle-link">
+                                Only admins with an account! <a href="login.php">Sign in</a>
+                            </div>
+
+                            <div class="footer-links">
+                                <a href="#">Terms of use.</a>
+                                <a href="#">Privacy policy.</a>
+                            </div>
+
+n                            <div class="modal <?php echo !empty($message) ? 'show' : ''; ?>" id="messageModal">
+                            <div class="modal-content">
+                                <div class="modal-title">tradevault.com says</div>
+                                <div class="modal-message"><?php echo $message; ?></div>
+                                <button class="modal-btn" onclick="closeModal()">OK</button>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+    <script src="../../../js/mock-api.js"></script>
+    <script src="../../../js/register.js"></script>
+<?php if (!empty($message)): ?>
+<script>
+    alert(<?php echo json_encode($message); ?>);
+    <?php if ($messageType === 'success'): ?>
+        window.location.href = 'Signin.php';
+    <?php endif; ?>
+</script>
+<?php endif; ?>
+<script>
+document.getElementById('ea_file').addEventListener('change', function(e) {
+    const fileNameEl = document.getElementById('file-name');
+    if (e.target.files.length > 0) {
+        fileNameEl.textContent = e.target.files[0].name;
+    } else {
+        fileNameEl.textContent = 'No file selected';
+    }
+});
+</script>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);(window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpbh-mt'},{'server':'p3plmcpnl495948'},{'dcenter':'p3'},{'cp_id':'10248081'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
